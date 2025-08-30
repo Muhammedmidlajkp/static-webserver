@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Bootstrap Template</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        .about-hero {
+            background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+            color: white;
+            padding: 4rem 0;
+            border-radius: 0 0 20px 20px;
+        }
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+        footer {
+            background-color: #f8f9fa;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand fw-bold ms-5 text-primary fs-3" href="#">STATIC WEBSITE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero Section -->
+    <div class="about-hero">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">About Us</h1>
+            <p class="lead">Learn more about our mission and team.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <section class="container my-5">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="mb-4">Our Story</h2>
+                <p class="lead mb-4">We are a passionate team dedicated to creating beautiful, functional websites that help businesses grow.</p>
+                
+                <p>Founded in <span id="current-year"></span>, we've been committed to delivering high-quality web solutions that combine modern design with cutting-edge technology. Our Bootstrap templates are carefully crafted to ensure they meet the highest standards of quality and performance.</p>
+                
+                <p>We believe in creating products that are not only visually appealing but also intuitive to use and easy to customize for your specific needs.</p>
+                
+                <div class="my-5">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ed3c2191-cf20-489a-8bf1-23fe1bfa0a7c.png" alt="Team working together in a modern office space" class="img-fluid rounded-3">
+                </div>
+                
+                <h2 class="mb-4">Our Values</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="p-3 border rounded">
+                            <h4>Quality</h4>
+                            <p>We never compromise on quality, ensuring every template meets our rigorous standards before release.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="p-3 border rounded">
+                            <h4>Innovation</h4>
+                            <p>We're constantly evolving our designs to incorporate the latest web trends and technologies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center">
+        <div class="container">
+            <p class="mb-0">© <span id="year"></span> Bootstrap Template. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
